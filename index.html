@@ -5,200 +5,218 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SportQ - Football News & Stats</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&display=swap"
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
   </head>
   <body>
     <header class="site-header">
+      <div class="login-area">
+        <a href="#" class="login-btn">Log in </a>
+        <img src="images/profile.png" alt="Login Button" />
+      </div>
       <div class="header-container">
         <div class="logo">
-          <img src="images/logo.png" alt="SportQ Logo" />
+          <img src="images/sportiq-logo.svg" alt="SportQ Logo" />
         </div>
         <nav class="main-nav">
           <ul>
-            <li><a href="#">Table</a></li>
+            <li><a href="#">Headlines</a></li>
+            <li><a href="#">Latest news</a></li>
+            <li><a href="#">Highlights</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
             <li><a href="#">sportiq.tv</a></li>
-            <li><a href="#">Draws</a></li>
-            <li><a href="#">Result simulator</a></li>
-            <li><a href="#">Gaming</a></li>
-            <li><a href="#">Stats</a></li>
-            <li><a href="#">Teams</a></li>
-            <li><a href="#">News</a></li>
-            <li><a href="#">History</a></li>
-            <li><a href="#">More</a></li>
           </ul>
         </nav>
-        <div class="login-area">
-          <a href="#" class="login-btn"
-            >Login in <i class="fa-regular fa-user"></i
-          ></a>
-        </div>
       </div>
     </header>
 
     <section class="hero-section">
       <div class="hero-container">
-        <!-- Left Side: Exported Graphic with Phone -->
+        <!-- Left Side -->
         <div class="hero-main-image">
-          <img src="images/hero-main.jpg" alt="Featured Players Graphic" />
+          <img src="images/Frame 3.png" alt="Featured Players Graphic" />
         </div>
 
-        <!-- Right Side: Headlines -->
+        <!-- Right Side -->
         <div class="hero-headlines">
           <h2>HEADLINES</h2>
           <div class="headline-list">
             <div class="headline-item">
-              <img src="images/headline-thumb-1.jpg" alt="Match day 6" />
+              <img src="images/headline1.png" alt="Match day 6" />
               <p>Match day 6 preview</p>
             </div>
             <div class="headline-item">
-              <img src="images/headline-thumb-2.jpg" alt="Match day 12" />
+              <img src="images/headline2.png" alt="Match day 12" />
               <p>Match day 12 preview</p>
             </div>
             <div class="headline-item">
-              <img src="images/headline-thumb-3.jpg" alt="PSG vs Bayern" />
+              <img src="images/headline3.png" alt="PSG vs Bayern" />
               <p>PSG vs Bayern: Previous meetings</p>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <section class="latest-news-section">
-        <div class="container">
-            <h2 class="section-title">Latest news</h2>
-            
-            <div class="news-grid">
-                <!-- Left Side: Large Exported Graphic -->
-                <div class="news-main">
-                    <img src="images/latest-news-main.jpg" alt="Champions League Starting Lineup">
-                </div>
-                
-                <!-- Right Side: News Thumbnails -->
-                <div class="news-sidebar">
-                    <div class="news-card">
-                        <img src="images/news-thumb-1.jpg" alt="Arsenal vs Manchester United">
-                        <div class="news-card-content">
-                            <p>Arsenal vs Manchester United : 2026 ucl final</p>
-                        </div>
-                    </div>
-                    <div class="news-card">
-                        <img src="images/news-thumb-2.jpg" alt="Match-day 15 preview">
-                        <div class="news-card-content">
-                            <p>Match-day 15 preview</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="view-all-container">
-                <a href="#" class="btn-outline">View all news</a>
-            </div>
-        </div>
-    </section>
 
+    <section class="latest-news-section">
+      <div class="container">
+        <h3 class="section-title">Latest news</h3>
+
+        <div class="news-grid">
+          <!-- Left Side -->
+          <div class="news-main">
+            <img
+              src="images/latest-news-main.png"
+              alt="Champions League Starting Lineup"
+            />
+          </div>
+
+          <!-- Right Side -->
+          <div class="news-sidebar">
+            <div class="news-card">
+              <img
+                src="images/headline1.png"
+                alt="Arsenal vs Manchester United"
+              />
+              <div class="news-card-content">
+                <p>Arsenal vs Manchester United : 2026 ucl final</p>
+              </div>
+            </div>
+            <div class="news-card">
+              <img src="images/headline3.png" alt="Match-day 15 preview" />
+              <div class="news-card-content">
+                <p>Match-day 15 preview</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="view-all-container">
+          <a href="#" class="btn-outline">View all news</a>
+        </div>
+      </div>
+    </section>
 
     <section class="highlights-section">
-        <div class="container">
-            <div class="highlights-header">
-                <h2 class="section-title">Highlights</h2>
-                <div class="slider-controls">
-                    <button class="arrow-btn"><i class="fa-solid fa-chevron-left"></i></button>
-                    <button class="arrow-btn"><i class="fa-solid fa-chevron-right"></i></button>
-                </div>
-            </div>
-            
-            <div class="highlights-grid">
-                <div class="highlight-card">
-                    <img src="images/highlight-1.jpg" alt="Isak scores">
-                    <div class="highlight-info">
-                        <span class="date">26/11/2026</span>
-                        <p>Isak at the double in Bruges</p>
-                    </div>
-                </div>
-                <div class="highlight-card">
-                    <img src="images/highlight-2.jpg" alt="Gabriel Scores">
-                    <div class="highlight-info">
-                        <span class="date">07/12/2026</span>
-                        <p>Gabriel Scores a header</p>
-                    </div>
-                </div>
-                <div class="highlight-card">
-                    <img src="images/highlight-3.jpg" alt="Bruno scores">
-                    <div class="highlight-info">
-                        <span class="date">26/11/2026</span>
-                        <p>Bruno scores a brace</p>
-                    </div>
-                </div>
-                <div class="highlight-card">
-                    <img src="images/highlight-4.jpg" alt="Estavao scores">
-                    <div class="highlight-info">
-                        <span class="date">26/11/2026</span>
-                        <p>Estavao scores a fantastic goal</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="view-all-container right-align">
-                <a href="#" class="btn-outline">View all Highlights</a>
-            </div>
+      <div class="container">
+        <div class="highlights-header">
+          <h2 class="section-title">Highlights</h2>
+          <div class="slider-controls">
+            <img src="images/button-left.png" alt="Isak scores" />
+            <img src="images/button-right.png" alt="Isak scores" />
+          </div>
         </div>
+
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <img src="images/isaka.png" alt="Isak scores" />
+            <div class="highlight-info">
+              <span class="date">26/11/2026</span>
+              <p>Isak at the double in Bruges</p>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <img src="images/gabriel.png" alt="Gabriel Scores" />
+            <div class="highlight-info">
+              <span class="date">07/12/2026</span>
+              <p>Gabriel Scores a header</p>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <img src="images/bruno.png" alt="Bruno scores" />
+            <div class="highlight-info">
+              <span class="date">26/11/2026</span>
+              <p>Bruno scores a brace</p>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <img src="images/estavoa.png" alt="Estavao scores" />
+            <div class="highlight-info">
+              <span class="date">26/11/2026</span>
+              <p>Estavao scores a fantastic goal</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="view-all-container right-align">
+          <a href="#" class="btn-outline">View all Highlights</a>
+        </div>
+      </div>
     </section>
- 
 
     <!-- Footer Section -->
-     <footer class="site-footer">
-        <div class="container">
-            <div class="footer-top">
-                <div class="footer-logo">
-                    <img src="images/logo.png" alt="SportQ Logo">
-                </div>
-                
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <a href="#">Matches</a>
-                        <a href="#">Table</a>
-                        <a href="#">Draws</a>
-                    </div>
-                    <div class="footer-column">
-                        <a href="#">Result simulator</a>
-                        <a href="#">Gaming</a>
-                        <a href="#">Stats</a>
-                    </div>
-                    <div class="footer-column">
-                        <a href="#">Teams</a>
-                        <a href="#">News</a>
-                        <a href="#">History</a>
-                    </div>
-                    <div class="footer-column">
-                        <a href="#">About</a>
-                        <a href="#">Store (clubs)</a>
-                    </div>
-                </div>
- 
-                <div class="footer-social">
-                    <p>FOLLOW US ON</p>
-                    <div class="social-icons">
-                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                    </div>
-                </div>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="logo-links">
+            <div class="footer-logo">
+              <img src="images/sportiq-logo.svg" alt="SportQ Logo" />
             </div>
- 
-            <div class="footer-bottom-links">
-                <a href="#">Privacy</a>
-                <a href="#">Terms and conditions</a>
-                <a href="#">Cookie policy</a>
-                <a href="#">Privacy settings</a>
+
+            <div class="footer-links">
+              <div class="footer-column">
+                <a href="#">Matches</a>
+                <a href="#">Table</a>
+                <a href="#">Draws</a>
+              </div>
+              <div class="footer-column">
+                <a href="#">Result simulator</a>
+                <a href="#">Gaming</a>
+                <a href="#">Stats</a>
+              </div>
+              <div class="footer-column">
+                <a href="#">Teams</a>
+                <a href="#">News</a>
+                <a href="#">History</a>
+              </div>
+              <div class="footer-column">
+                <a href="#">About</a>
+                <a href="#">Store (clubs)</a>
+              </div>
             </div>
- 
-            <div class="footer-disclaimer">
-                <p>The SPORTIQ name, logo, and all associated trademarks, brand elements, and content are the property of SPORTIQ or their respective owners and are protected by applicable intellectual property laws. No use, reproduction, or distribution of these materials for commercial purposes is permitted without prior written consent. Use of the SPORTIQ website signifies your agreement to our Terms and Conditions and Privacy Policy.</p>
+          </div>
+
+          <div class="footer-social">
+            <p>FOLLOW US ON</p>
+            <div class="social-icons">
+              <a href="#"><img src="images/x.svg" alt="X Logo" /></a>
+              <a href="#"
+                ><img src="images/facebook.svg" alt="Facebook Logo"
+              /></a>
+              <a href="#"
+                ><img src="images/youtube.svg" alt="Youtube Logo"
+              /></a>
+              <a href="#"
+                ><img src="images/instagram.svg" alt="Instagram Logo"
+              /></a>
             </div>
+          </div>
         </div>
+
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms and conditions</a>
+          <a href="#">Cookie policy</a>
+          <a href="#">Privacy settings</a>
+        </div>
+
+        <div class="footer-disclaimer">
+          <p>
+            The SPORTIQ name, logo, and all associated trademarks, brand
+            elements, and content are the property of SPORTIQ or their
+            respective owners and are protected by applicable intellectual
+            property laws. No use, reproduction, or distribution of these
+            materials for commercial purposes is permitted without prior written
+            consent. Use of the SPORTIQ website signifies your agreement to our
+            Terms and Conditions and Privacy Policy.
+          </p>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
